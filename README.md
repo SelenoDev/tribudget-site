@@ -1,16 +1,104 @@
-# React + Vite
+# TriBudget — Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A mobile-first website for TriBudget, a personal finance
+application designed to simplify budgeting, expense tracking,
+income management and financial organization.
 
-Currently, two official plugins are available:
+Developed by Seleno Development.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Overview
 
-## React Compiler
+This project extends the TriBudget mobile application into
+a responsive web experience while maintaining its visual
+identity and user-centered design principles.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The project also serves as a practical implementation of
+front-end development concepts, combining UI/UX design
+with modern web technologies.
 
-## Expanding the ESLint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React — Component-based user interfaces
+- Vite — Development and build environment
+- Bootstrap — Responsive layouts and UI components
+- Bootstrap Icons — Icon library
+- JavaScript (ES6+) — Application logic
+- HTML5 — Semantic structure
+- CSS3 — Custom styling
+- ESLint — Code quality
+- Git & GitHub — Version control
+
+## Design Principles
+
+- Mobile-first development
+- Responsive design
+- Component-based architecture
+- Visual consistency
+- Accessibility
+- User-centered design
+- Maintainability and reusability
+
+## Project Structure
+
+    tribudget-site/
+    ├── public/
+    ├── src/
+    │   ├── assets/
+    │   ├── components/
+    │   │   └── Navbar.jsx
+    │   ├── App.jsx
+    │   ├── App.css
+    │   ├── index.css
+    │   └── main.jsx
+    ├── index.html
+    ├── package.json
+    └── vite.config.js
+
+## Getting Started
+
+Clone the repository:
+
+    git clone https://github.com/SelenoDev/tribudget-site.git
+
+Navigate to the project directory:
+
+    cd tribudget-site
+
+Install dependencies:
+
+    npm install
+
+Start the development server:
+
+    npm run dev -- --host
+
+Create a production build:
+
+    npm run build
+
+## Development Roadmap
+
+- [x] React and Vite environment setup
+- [x] Bootstrap integration
+- [x] Responsive navigation
+- [x] Git and GitHub integration
+- [ ] UI/UX design in Figma
+- [ ] Design system and visual identity
+- [ ] Website component development
+- [ ] Accessibility testing
+- [ ] Responsive testing
+- [ ] Production deployment
+
+## Project Status
+
+Currently in development.
+
+## Developer
+
+**Seleno Development**
+
+UI/UX Design · Mobile Development · Front-End Development
+
+---
+
+Copyright © 2026 Seleno Development. All rights reserved.
