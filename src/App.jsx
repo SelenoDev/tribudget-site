@@ -1,6 +1,11 @@
-/*  */
+/* Initiate components */
 
 import Navbar from "./components/Navbar.jsx"
+import Hero from './components/Hero.jsx'
+import Features from './components/Features.jsx'
+import Gallery from './components/Gallery.jsx'
+import Footer from './components/Footer.jsx'
+import BackToTop from './components/BackToTop.jsx'
 
 function App() {
   return (
@@ -9,11 +14,17 @@ function App() {
     <Navbar/>
     
     <main>
-      <h1>TriBudget</h1>
-      <p>Take control of your finances.</p>
+
+      <Hero/>
+      <Features/>
+      <Gallery/>
+
     </main>
+
+    <Footer/>
+   <BackToTop/> 
     </>
-    
+
   )
 } // end app
 

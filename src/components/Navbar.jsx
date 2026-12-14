@@ -5,7 +5,7 @@ function Navbar() {
     <nav className="navbar navbar-expand-md tribudget-navbar" data-bs-theme="dark">
       <div className="container">
 
-        <a className="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <a className="navbar-brand d-flex align-items-center gap-2" href="/">
             <img src={logo} alt="" width="32" height="32" />
             <span>TriBudget</span>
         </a>
@@ -25,13 +25,13 @@ function Navbar() {
         <div className="collapse navbar-collapse" id="navbarMenu">
           <ul className="navbar-nav ms-auto">
             <li className="nav-item">
-              <a className="nav-link" href="#home">Home</a>
+              <a className="nav-link" href="/">Home</a>
             </li>
             <li className="nav-item">
               <a className="nav-link" href="#features">Features</a>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="#download">Download</a>
+              <a className="nav-link" href="#gallery">Explore the App</a>
             </li>
           </ul>
         </div>

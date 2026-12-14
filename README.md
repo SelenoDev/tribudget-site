@@ -38,22 +38,6 @@ with modern web technologies.
 - User-centered design
 - Maintainability and reusability
 
-## Project Structure
-
-    tribudget-site/
-    ├── public/
-    ├── src/
-    │   ├── assets/
-    │   ├── components/
-    │   │   └── Navbar.jsx
-    │   ├── App.jsx
-    │   ├── App.css
-    │   ├── index.css
-    │   └── main.jsx
-    ├── index.html
-    ├── package.json
-    └── vite.config.js
-
 ## Getting Started
 
 Clone the repository:
@@ -75,23 +59,6 @@ Start the development server:
 Create a production build:
 
     npm run build
-
-## Development Roadmap
-
-- [x] React and Vite environment setup
-- [x] Bootstrap integration
-- [x] Responsive navigation
-- [x] Git and GitHub integration
-- [x] UI/UX design in Figma
-- [ ] Design system and visual identity
-- [ ] Website component development
-- [ ] Accessibility testing
-- [ ] Responsive testing
-- [ ] Production deployment
-
-## Project Status
-
-Currently in development.
 
 ## Developer
 
