@@ -82,7 +82,7 @@ Create a production build:
 - [x] Bootstrap integration
 - [x] Responsive navigation
 - [x] Git and GitHub integration
-- [ ] UI/UX design in Figma
+- [x] UI/UX design in Figma
 - [ ] Design system and visual identity
 - [ ] Website component development
 - [ ] Accessibility testing

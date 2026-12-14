@@ -1,6 +1,64 @@
 /* Global styles */
 
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* =========================
+   TriBudget Design Tokens
+   ========================= */
+
+:root {
+  /* Brand colors */
+  --brand-primary: #295E67;
+  --brand-accent: #69C4B0;
+  --brand-navy: #171234;
+
+  /* Surface colors */
+  --surface-light: #E2F2F6;
+  --surface-white: #FFFFFF;
+
+  /* Text colors */
+  --text-primary: #212529;
+  --text-secondary: #6C757D;
+
+  /* Borders */
+  --border-default: #DEE2E6;
+
+  /* Typography */
+  --font-family: 'Poppins', sans-serif;
+}
+
+/* Global styles */
+
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: var(--font-family);
+  background-color: var(--surface-white);
+  color: var(--text-primary);
+}
+
+/* Navigation */
+
+.tribudget-navbar {
+  background-color: var(--brand-primary);
+  min-height: 64px;
+}
+
+.tribudget-navbar .navbar-brand {
+  color: var(--surface-white);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.tribudget-navbar .nav-link {
+  color: var(--surface-white);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.tribudget-navbar .nav-link:hover {
+  color: var(--brand-accent);
+}
+
+.tribudget-navbar .navbar-brand img {
+  object-fit: contain;
 }

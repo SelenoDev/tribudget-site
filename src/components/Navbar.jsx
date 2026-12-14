@@ -1,10 +1,13 @@
+import logo from '../assets/tribudget-logo.svg'
+
 function Navbar() {
   return (
-    <nav className="navbar navbar-expand-md bg-light">
+    <nav className="navbar navbar-expand-md tribudget-navbar" data-bs-theme="dark">
       <div className="container">
 
-        <a className="navbar-brand" href="/">
-          TriBudget
+        <a className="navbar-brand d-flex align-items-center gap-2" href="#home">
+            <img src={logo} alt="" width="32" height="32" />
+            <span>TriBudget</span>
         </a>
 
         <button
@@ -39,3 +42,5 @@ function Navbar() {
 }
 
 export default Navbar
+
+
