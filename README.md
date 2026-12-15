@@ -1,4 +1,4 @@
-# TriBudget — Web
+# TriBudget — Site
 
 A mobile-first website for TriBudget, a personal finance
 application designed to simplify budgeting, expense tracking,

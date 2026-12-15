@@ -1,0 +1,60 @@
+# ==================================
+
+# TriBudget Security Configuration
+
+# Seleno Development
+
+# ==================================
+
+# Disable directory browsing
+
+Options -Indexes
+
+# Default entry point
+
+DirectoryIndex index.html
+
+# ==================================
+
+# HTTP Security Headers
+
+# ==================================
+
+<IfModule mod_headers.c>
+
+    # Prevent clickjacking
+    Header always set X-Frame-Options "DENY"
+
+    # Prevent MIME-type sniffing
+    Header always set X-Content-Type-Options "nosniff"
+
+    # Protect referrer information
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+    # Disable unnecessary browser permissions
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+
+    # Prevent unauthorized content execution
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none';"
+
+</IfModule>
+
+# ==================================
+
+# React Router Configuration
+
+# ==================================
+
+<IfModule mod_rewrite.c>
+
+    RewriteEngine On
+    RewriteBase /
+
+    # Preserve existing files and directories
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Allow React Router to handle navigation
+    RewriteRule ^ index.html [L]
+
+</IfModule>

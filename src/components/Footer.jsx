@@ -1,4 +1,5 @@
 import logo from '../assets/tribudget-logo.svg'
+import { Link } from 'react-router'
 
 function Footer() {
   return (
@@ -39,9 +40,9 @@ function Footer() {
             <h3>Support</h3>
 
             <ul>
-              <li>Privacy Policy</li>
-              <li>Terms of Use</li>
-              <li>Contact & Support</li>
+              <li><Link to="/privacy">Privacy Policy</Link></li>
+              <li><Link to="/terms">Terms of Use</Link></li>
+              <li><Link to="/support">Contact & Support</Link></li>
             </ul>
 
           </div>

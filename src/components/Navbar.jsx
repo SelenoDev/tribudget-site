@@ -1,14 +1,15 @@
 import logo from '../assets/tribudget-logo.svg'
+import { Link, NavLink } from 'react-router'
 
 function Navbar() {
   return (
     <nav className="navbar navbar-expand-md tribudget-navbar" data-bs-theme="dark">
       <div className="container">
 
-        <a className="navbar-brand d-flex align-items-center gap-2" href="/">
+        <Link className="navbar-brand d-flex align-items-center gap-2" to="/">
             <img src={logo} alt="" width="32" height="32" />
             <span>TriBudget</span>
-        </a>
+        </Link>
 
         <button
           className="navbar-toggler"
@@ -23,17 +24,28 @@ function Navbar() {
         </button>
 
         <div className="collapse navbar-collapse" id="navbarMenu">
+          
           <ul className="navbar-nav ms-auto">
+
             <li className="nav-item">
-              <a className="nav-link" href="/">Home</a>
-            </li>
+              <NavLink className="nav-link" to="/" end>
+              Home
+              </NavLink>
+              </li>
+
             <li className="nav-item">
-              <a className="nav-link" href="#features">Features</a>
-            </li>
+              <a className="nav-link" href="/#features">
+              Features
+              </a>
+              </li>
+
             <li className="nav-item">
-              <a className="nav-link" href="#gallery">Explore the App</a>
+              <a className="nav-link" href="/#gallery">
+              Explore the App
+              </a>
             </li>
           </ul>
+
         </div>
 
       </div>
