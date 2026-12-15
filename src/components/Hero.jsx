@@ -1,5 +1,3 @@
-import mockup from '../assets/mockup-tri1.png'
-
 function Hero() {
   return (
     <section id="home" className="hero-section">
@@ -33,9 +31,13 @@ function Hero() {
             <div className="hero-shape"></div>
 
             <img
-              src={mockup}
-              alt="TriBudget mobile application preview"
-              className="img-fluid hero-image"
+            src="/mockup-tri1.webp"
+            alt="TriBudget app preview"
+            className="img-fluid hero-image"
+            width={600}
+            height={1246}
+            loading="eager"
+            fetchPriority="high"
             />
 
           </div>

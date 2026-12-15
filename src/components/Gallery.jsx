@@ -1,7 +1,7 @@
-import dashboard from '../assets/dashboard.png'
-import paycheck from '../assets/paycheck-log.png'
-import cashflow from '../assets/cash-flow.png'
-import bills from '../assets/bill-reminders.png'
+import dashboard from '../assets/dashboard.webp'
+import paycheck from '../assets/paycheck-log.webp'
+import cashflow from '../assets/cash-flow.webp'
+import bills from '../assets/bill-reminders.webp'
 
 function Gallery() {
   const screenshots = [
@@ -28,7 +28,10 @@ function Gallery() {
                 src={screenshot.image}
                 alt={screenshot.title}
                 className="img-fluid"
+                width={500}
+                height={1087}
                 loading="lazy"
+                decoding="async"
               />
             </div>
           ))}

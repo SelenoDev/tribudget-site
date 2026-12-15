@@ -1,7 +1,5 @@
 /* Global styles */
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
-
 /* =========================
    TriBudget Design Tokens
    ========================= */
@@ -706,4 +704,13 @@ main {
   .error-code {
     font-size: 160px;
   }
+}
+
+/* Page Loading State */
+
+.page-loading {
+  display: block;
+  padding: 64px 24px;
+  text-align: center;
+  color: var(--brand-primary);
 }
