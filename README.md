@@ -229,8 +229,6 @@ Target hosting provider: IONOS
 
 Production domain: https://tribudget.com
 
-Status: Preparing for production deployment.
-
 ## Developer
 
 Designed and developed by Seleno Development.
