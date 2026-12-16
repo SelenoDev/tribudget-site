@@ -193,10 +193,10 @@ Mobile audit performed in the local development environment.
 
 | Category       |   Score |
 | -------------- | ------: |
-| Performance    |  60/100 |
+| Performance    |  98/100 |
 | Accessibility  | 100/100 |
 | Best Practices | 100/100 |
-| SEO            |  92/100 |
+| SEO            | 100/100 |
 
 Additional performance optimization and production testing are planned.
 
